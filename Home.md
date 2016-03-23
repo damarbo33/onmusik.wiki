@@ -8,7 +8,7 @@ Onmusik es una aplicación que permite hacer streaming de tu música subida a dr
 
 ## ¿Cómo es la aplicación?
 
-La interfaz de Onmusik es muy sencilla. Es un reproductor de música que muestra los álbums y las canciones de cada álbum subido. En la siguiente imagen se explica mejor: 
+La interfaz de Onmusik es muy sencilla. Es un reproductor de música que muestra los álbums y cada una de sus canciones subidas. Una imagen vale más que mil palabras: 
 
 ![Explicación de la interfaz](https://dl.dropboxusercontent.com/u/27757291/06_Explaining.png)
 
