@@ -1,6 +1,6 @@
 ## Descargar Onmusik
 
-La aplicación se puede descargar del siguiente enlace [https://dl.dropboxusercontent.com/u/27757291/OnMusik1.1.zip](Descargar Onmusik)
+La aplicación se puede descargar del siguiente enlace [https://github.com/damarbo33/onmusik/blob/master/Release/OnMusik1.1.zip](Descargar Onmusik)
 
 ## ¿Qué es Onmusik?
 
