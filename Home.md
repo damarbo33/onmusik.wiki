@@ -1,6 +1,6 @@
 ## Descargar Onmusik
 
-La aplicación se puede descargar del siguiente enlace [Descargar Onmusik](https://dl.dropboxusercontent.com/u/27757291/OnMusik1.0.zip)
+La aplicación se puede descargar del siguiente enlace [Descargar Onmusik](https://dl.dropboxusercontent.com/u/27757291/OnMusik1.1.zip)
 
 ## ¿Qué es Onmusik?
 
@@ -47,4 +47,3 @@ Pulsando el botón, se muestra el explorador de archivos, en el que podemos sele
 **Con un poco de paciencia**, se subirá el disco y al final se refrescará la lista de los álbumes. La aplicación muestra los discos de la siguiente forma
 
 ![Reproduciendo una canción](https://dl.dropboxusercontent.com/u/27757291/05_Playing.png)
-
