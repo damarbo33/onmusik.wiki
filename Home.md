@@ -47,3 +47,8 @@ Pulsando el botón, se muestra el explorador de archivos, en el que podemos sele
 **Con un poco de paciencia**, se subirá el disco y al final se refrescará la lista de los álbumes. La aplicación muestra los discos de la siguiente forma
 
 ![Reproduciendo una canción](https://dl.dropboxusercontent.com/u/27757291/05_Playing.png)
+
+### Ecualizando el audio
+Desde la versión 1.2 se ha introducido un ecualizador de audio para aumentar los graves o los agudos de la salida de audio. Los controles que aparecen más a la izquierda modifican las frecuencias más bajas, mientras que los de la derecha modifican las más altas
+
+![Mostrando el ecualizador](https://dl.dropboxusercontent.com/u/27757291/11_equalizer.png)
