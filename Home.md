@@ -12,6 +12,9 @@ La interfaz de Onmusik es muy sencilla. Es un reproductor de música que muestra
 
 ![Explicación de la interfaz](https://dl.dropboxusercontent.com/u/27757291/06_Explaining.png)
 
+## ¿Qué formatos de música soporta?
+Pues prácticamente todos. La aplicación se encarga de convertir los ficheros de música al formato Ogg, que es un formato contenedor libre y abierto, desarrollado y mantenido por la Fundación Xiph.Org que no está restringido por las patentes de software, y está diseñado para proporcionar una difusión de flujo eficiente y manipulación de multimedios digitales de alta calidad.
+
 ## Empezar a usar Onmusik
 
 ### Dar permisos a la aplicación para usar Dropbox
