@@ -57,3 +57,8 @@ Pulsando el botón, se muestra el explorador de archivos, en el que podemos sele
 Desde la versión 1.2 se ha introducido un ecualizador de audio para aumentar los graves o los agudos de la salida de audio. Los controles que aparecen más a la izquierda modifican las frecuencias más bajas, mientras que los de la derecha modifican las más altas
 
 ![Mostrando el ecualizador](https://dl.dropboxusercontent.com/u/27757291/11_equalizer.png)
+
+### Descargando la letra de las canciones
+Desde la versión 1.3 se ha introducido un visualizador de la letra de las canciones. Sólo hay que pulsar en el botón de la letra "A" y aparecerá la letra de la canción seleccionada en el momento
+
+![Visualizando la letra de la música](https://dl.dropboxusercontent.com/u/27757291/12_Lyrics.png)
