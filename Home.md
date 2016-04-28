@@ -62,3 +62,9 @@ Desde la versión 1.2 se ha introducido un ecualizador de audio para aumentar lo
 Desde la versión 1.3 se ha introducido un visualizador de la letra de las canciones. Sólo hay que pulsar en el botón de la letra "A" y aparecerá la letra de la canción seleccionada en el momento
 
 ![Visualizando la letra de la música](https://dl.dropboxusercontent.com/u/27757291/12_Lyrics.png)
+
+### Reproduciendo ficheros locales
+Desde la versión 1.5 se ha introducido la opción de reproducir ficheros locales especificando el fichero por parámetro o mediante el icono de carpeta de la aplicación
+
+### Añadiendo otros servidores
+Desde la versión 1.6 se puede conectar con Google Drive también
