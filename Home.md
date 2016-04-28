@@ -1,7 +1,7 @@
 ## Descargar Onmusik
 
 La última versión de la aplicación se puede descargar del siguiente enlace:
-* [Descargar Onmusik V1.5](https://github.com/damarbo33/onmusik/raw/master/Release/OnMusik1.5.zip)
+* [Descargar Onmusik V1.6](https://github.com/damarbo33/onmusik/raw/master/Release/OnMusik1.6.zip)
 * [Versiones Anteriores](https://github.com/damarbo33/onmusik/tree/master/Release)
 
 ## ¿Qué es Onmusik?
