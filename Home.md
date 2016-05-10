@@ -73,3 +73,26 @@ Desde la versión 1.6 se puede conectar con Google Drive también
 Desde la versión 1.7 se puede alternar el visualizador gráfico de barras con el visualizador de onda con pulsar doble click en su espacio.
 
 ![Ecualizador gráfico](https://dl.dropboxusercontent.com/u/27757291/13_BarVis.png)
+
+###Conversión de CD's
+Desde la versión 1.8 se pueden subir CD's de música directamente desde la aplicación. Onmusik se encarga de realizar los siguientes pasos de forma automatizada: 
+- Extraer las pistas del CD a una carpeta temporal
+- Buscar información de las pistas en el servicio freedb.org (para ello es necesario configurar el servicio cddb)
+- Convertir las pistas extraídas al formato .ogg 
+- Finalmente, subir las pistas del cd al servidor seleccionado
+
+Para subir el cd, primero debemos pulsar en el icono creado a tal efecto:
+![Icono de subida de cd's](https://dl.dropboxusercontent.com/u/27757291/14_uploadCD.png)
+
+y luego seleccionar la unidad de cd en la que está insertado el disco de música que queremos convertir
+![Seleccionando la unidad](https://dl.dropboxusercontent.com/u/27757291/15_SelectDrive.png)
+
+para finalmente, seleccionar el servidor al que queremos subir nuestra música
+![Seleccionando la unidad](https://dl.dropboxusercontent.com/u/27757291/17_selectUploadServer.png)
+
+####Obtener información de CD's
+La información de las pistas de los cd's no está codificada en el disco, por eso es necesario acceder a una base de datos que contenga todas las pistas de cada álbum publicado. Para ello es necesario generar un identificador de cd que se encarga de asociarlo con su información. Este identificador es generado por la aplicación Onmusik y se envía al servicio ofrecido por [freedb.org](http://www.freedb.org/)
+
+Para que la aplicación obtenga los datos es necesario que envíe a "freedb.org" un usuario y un nombre de máquina. Puedes introducir lo que te apetezca, (no es un login ni nada por el estilo pero "freedb.org" requiere que se envíe algo). Estos datos los puedes introducir con la opción "Opciones CDDB" que se muestra en la última imagen del punto anterior.
+
+![Introduciendo los datos para obtener info de freedb.org](https://dl.dropboxusercontent.com/u/27757291/16_UpdatecddbInfo.png)
