@@ -6,7 +6,7 @@ La última versión de la aplicación se puede descargar del siguiente enlace:
 
 ## ¿Qué es Onmusik?
 
-Onmusik es una aplicación que permite hacer streaming de tu música subida a dropbox. De este modo puedes tener todas las canciones de forma online en cualquier sitio en el que estés
+Onmusik es una aplicación que permite hacer streaming de tu música subida a Dropbox o Google Drive. De este modo puedes tener todas las canciones de forma online en cualquier sitio en el que estés
 
 ## ¿Cómo es la aplicación?
 
@@ -19,7 +19,7 @@ Pues prácticamente todos. La aplicación se encarga de convertir los ficheros d
 
 ## Empezar a usar Onmusik
 
-### Dar permisos a la aplicación para usar Dropbox
+### Dar permisos a la aplicación para usar Dropbox o Google Drive
 
 Al iniciar la aplicación por primera vez, la aplicación nos pedirá que nos loguemos en Dropbox para poder almacenar y acceder a las canciones a subir en la nube. 
 
