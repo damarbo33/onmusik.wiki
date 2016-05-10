@@ -93,6 +93,6 @@ para finalmente, seleccionar el servidor al que queremos subir nuestra música
 ####Obtener información de CD's
 La información de las pistas de los cd's no está codificada en el disco, por eso es necesario acceder a una base de datos que contenga todas las pistas de cada álbum publicado. Para ello es necesario generar un identificador de cd que se encarga de asociarlo con su información. Este identificador es generado por la aplicación Onmusik y se envía al servicio ofrecido por [freedb.org](http://www.freedb.org/)
 
-Para que la aplicación obtenga los datos es necesario que envíe a "freedb.org" un usuario y un nombre de máquina. Puedes introducir lo que te apetezca, (no es un login ni nada por el estilo pero "freedb.org" requiere que se envíe algo). Estos datos los puedes introducir con la opción "Opciones CDDB" que se muestra en la última imagen del punto anterior.
+Para que la aplicación obtenga los datos es necesario que envíe a "freedb.org" un usuario y un nombre de máquina. Puedes introducir lo que te apetezca, (no es un login ni nada por el estilo pero "freedb.org" requiere que se envíe algo). Estos datos los puedes introducir con la opción "Opciones CDDB" que se muestra en las imágenes del punto anterior.
 
 ![Introduciendo los datos para obtener info de freedb.org](https://dl.dropboxusercontent.com/u/27757291/16_UpdatecddbInfo.png)
