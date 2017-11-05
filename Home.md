@@ -1,7 +1,7 @@
 ## Descargar Onmusik
 
 La última versión de la aplicación se puede descargar del siguiente enlace:
-* [Descargar Onmusik V1.8](https://github.com/damarbo33/onmusik/raw/master/Release/OnMusik1.8.zip)
+* [Descargar Onmusik V1.9](https://github.com/damarbo33/onmusik/raw/master/Release/OnMusik1.9.zip)
 * [Versiones Anteriores](https://github.com/damarbo33/onmusik/tree/master/Release)
 
 ## ¿Qué es Onmusik?
@@ -96,3 +96,6 @@ La información de las pistas de los cd's no está codificada en el disco, por e
 Para que la aplicación obtenga los datos es necesario que envíe a "freedb.org" un usuario y un nombre de máquina. Puedes introducir lo que te apetezca, (no es un login ni nada por el estilo pero "freedb.org" requiere que se envíe algo). Estos datos los puedes introducir con la opción "Opciones CDDB" que se muestra en las imágenes del punto anterior.
 
 ![Introduciendo los datos para obtener info de freedb.org](https://dl.dropboxusercontent.com/u/27757291/16_UpdatecddbInfo.png)
+
+###Soporte a onedrive
+Desde la versión 1.9 se incluye soporte para onedrive
